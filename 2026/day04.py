@@ -40,7 +40,8 @@ def find_sequences(barcode):
     the way the printing works you repeat the pattern over and over again
     as long as your print matches non? characters it's okay.
     So if you take batches of size n of the original barcode and
-    then make groups out of those, so for a barcode r?b???r?b, check size 3
+    then make groups out of just the first letter of those, 
+    so for a barcode r?b???r?b, check size 3
     (r?b, ???, r?b), the first letter of each batch: r?, second letter ?, third b?
     so a pattern of r?b will match the barcode
     so you need to zip together the batches, but if the barcode isn't an even
